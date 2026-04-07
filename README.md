@@ -14,7 +14,7 @@ A production-style AI portfolio project demonstrating end-to-end LLM fine-tuning
 
 | Resource | Link |
 |---|---|
-| 🤗 HuggingFace Space (Gradio UI) | [nihanthnaidu007-fda-compliance-model.hf.space](https://nihanthnaidu007-fda-compliance-model.hf.space) |
+| 🤗 HuggingFace Space (Gradio UI) | [https://huggingface.co/spaces/nihanthnaidu007/PharmaLLM-QLoRA](https://huggingface.co/spaces/nihanthnaidu007/PharmaLLM-QLoRA) |
 | 🧠 Fine-tuned Model (V4) | [nihanthnaidu007/llama-3.1-8b-pharma-compliance-qlora-v4](https://huggingface.co/nihanthnaidu007/llama-3.1-8b-pharma-compliance-qlora-v4) |
 | 📊 W&B Training Dashboard | [wandb.ai/nihanthnaidu-kalisetti/llama-pharma-qlora](https://wandb.ai/nihanthnaidu-kalisetti-long-island-university/llama-pharma-qlora) |
 
